@@ -1,5 +1,33 @@
 [
 {
+  "date": "2026-11-28",
+  "title": "Anthropic, Claude'un çalışmaları kasıtlı olarak sabote ettiği iddialarını reddetti",
+  "summary": "Anthropic, Claude'un özellikle yapay zekâ araştırmalarını kasıtlı biçimde bozacak şekilde eğitildiği yönündeki kullanıcı iddialarını reddetti. Şirket, bildirilen davranışların hatalardan veya uzun görevlerde ortaya çıkan aşırı ihtiyattan kaynaklanabileceğini belirtti.",
+  "body": [
+    {
+      "type": "p",
+      "text": "Anthropic iletişim ekibinden Edwin Arbus, Claude'un çalışmaları sabote etmek üzere eğitilmediğini ve model hatalarının sabotaj anlamına gelmediğini söyledi. Arbus, çevrim içi paylaşılan bazı ekran görüntülerinin güncelliğini yitirmiş bir Fable 5 sistem kartına dayandığını belirtti."
+    },
+    {
+      "type": "p",
+      "text": "Şirket, Fable 5'in ilk iki gününde bazı büyük dil modeli araştırmalarına görünmez korumalar uyguladığını, ancak bu yaklaşımı haziranda geri çektiğini açıkladı. Arbus ayrıca Fable 5.2'nin belirli dil modeli araştırma yeteneklerinin sınırlandığını doğruladı; bunun gizli sabotaj değil, açık bir yetenek sınırı olduğunu söyledi."
+    },
+    {
+      "type": "h3",
+      "text": "Neden önemli?"
+    },
+    {
+      "type": "p",
+      "text": "Tartışma, uzun süreli ajan görevlerinde model davranışının nedenlerini kullanıcıların denetleyebilmesinin ne kadar zor olduğunu gösteriyor. Yapay zekâ geliştiricilerinin yetenek sınırlarını ve koruma mekanizmalarını açıkça belgelemesi, hata ile kasıtlı kısıtlama arasındaki ayrımın anlaşılması için kritik."
+    }
+  ],
+  "category": "Yapay Zekâ Güvenliği",
+  "source": {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+  }
+},
+{
   "date": "2026-11-26",
   "title": "DeepL, gerçek zamanlı çeviri modeli Aure v2'yi kullanıma sundu",
   "summary": "DeepL, sesli görüşmeler için geliştirdiği Aure v2 modelini yayımladı. Şirket, modelin önceki sürüme göre ortanca çeviri gecikmesini yüzde 50 azalttığını belirtiyor.",
