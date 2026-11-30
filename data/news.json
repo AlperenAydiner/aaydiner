@@ -4022,5 +4022,33 @@
     "name": "Al Jazeera / Reuters",
     "url": "https://www.aljazeera.com/economy/2026/11/27/openai-countersues-apple-over-trade-secrets-as-ai-race-heats-up"
   }
+},
+{
+  "date": "2026-11-29",
+  "title": "Qure.ai, hastaneler için ajan tabanlı bakım koordinasyonu platformunu tanıttı",
+  "summary": "Qure.ai, hastanelerin kendi klinik protokollerini çalıştırılabilir iş akışlarına dönüştürmesini sağlayan yeni qTrack platformunu RSNA 2026'da tanıttı. Şirket ayrıca hekimlerin inceleyip düzenleyerek imzalaması için taslak radyoloji raporu oluşturan bir yapay zekâ özelliği duyurdu.",
+  "body": [
+    {
+      "type": "p",
+      "text": "Yeni qTrack; imzalanan rapor, işaretlenen yapay zekâ bulgusu veya kaçırılan randevu gibi olaylara göre görevleri ilgili kişiye yönlendiriyor. Platform, hastanelerin bakım protokollerini oluşturmasına, test etmesine ve Qure.ai çözümleriyle elektronik sağlık kaydı sistemlerini bağlayarak işletmesine imkân veriyor."
+    },
+    {
+      "type": "p",
+      "text": "Göğüs röntgeni iş akışlarında başlayacak rapor taslağı özelliği, hekim onayı olmadan nihai rapor üretmiyor; şirket bunun araştırma amaçlı olduğunu ve FDA onayı bulunmadığını belirtiyor. Qure.ai, ABD'de 250'den fazla hastanede çalıştığını ve 40 FDA onaylı bulguya sahip olduğunu bildiriyor."
+    },
+    {
+      "type": "h3",
+      "text": "Neden önemli?"
+    },
+    {
+      "type": "p",
+      "text": "Duyuru, tıbbi yapay zekânın yalnızca görüntüde hastalık saptamaktan takip, yönlendirme ve raporlama süreçlerine doğru genişlediğini gösteriyor. İnsan onayının korunması, klinik sorumluluk açısından önemli olsa da sistemin gerçek hasta sonuçlarına etkisi bağımsız çalışmalarla değerlendirilmek zorunda."
+    }
+  ],
+  "category": "Sağlıkta Yapay Zekâ",
+  "source": {
+    "name": "Qure.ai",
+    "url": "https://www.qure.ai/us/news-press-coverages/Qureai-Unveils-Next-Generation-Care-Coordination-Platform-and-New-AI-Reporting-Capability-at-RSNA-2026"
+  }
 }
 ]
