@@ -31,7 +31,7 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
 </head>
 <body>
 <h1>Kurye 06</h1>
-<progress id="cubuk" max="6669841" value="0" aria-label="Oyun yükleniyor"></progress>
+<progress id="cubuk" max="6669661" value="0" aria-label="Oyun yükleniyor"></progress>
 <p id="durum" role="status">Yükleniyor</p>
 <button id="tekrar" hidden>Tekrar dene</button>
 <noscript>Oyun için tarayıcında JavaScript açık olmalı.</noscript>
@@ -44,7 +44,7 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
   if (!window.DecompressionStream || !document.createElement('canvas').getContext('webgl2')) return dur('Bu tarayıcı oyunu açamıyor. Tarayıcını güncelle veya Chrome ile dene.')
   try {
     let inen = 0
-    const parcalar = await Promise.all(["oyun/9917753f4d-1.bin"].map(async ad => {
+    const parcalar = await Promise.all(["oyun/a845e9da8a-1.bin"].map(async ad => {
       const y = await fetch(ad, { cache: 'force-cache' })
       if (!y.ok) throw Error(ad + ' ' + y.status)
       const oku = y.body.getReader(), dizi = []
@@ -52,7 +52,7 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
         const { done, value } = await oku.read()
         if (done) return new Blob(dizi)
         dizi.push(value); cubuk.value = inen += value.length
-        durum.textContent = 'Yükleniyor %' + Math.min(99, Math.floor(inen / 6669841 * 100))
+        durum.textContent = 'Yükleniyor %' + Math.min(99, Math.floor(inen / 6669661 * 100))
       }
     }))
     const sayfa = await new Response(new Blob(parcalar).stream().pipeThrough(new DecompressionStream('gzip'))).text()
