@@ -32,7 +32,7 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
 </head>
 <body>
 <h1>Kurye 06</h1>
-<progress id="cubuk" max="6675742" value="0" aria-label="Oyun yükleniyor"></progress>
+<progress id="cubuk" max="6675837" value="0" aria-label="Oyun yükleniyor"></progress>
 <p id="durum" role="status">Yükleniyor</p>
 <button id="tekrar" hidden>Tekrar dene</button>
 <noscript>Oyun için tarayıcında JavaScript açık olmalı.</noscript>
@@ -45,7 +45,7 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
   if (!window.DecompressionStream || !document.createElement('canvas').getContext('webgl2')) return dur('Bu tarayıcı oyunu açamıyor. Tarayıcını güncelle veya Chrome ile dene.')
   try {
     let inen = 0
-    const parcalar = await Promise.all(["oyun/f587422514-1.bin"].map(async ad => {
+    const parcalar = await Promise.all(["oyun/0d093c495c-1.bin"].map(async ad => {
       const y = await fetch(ad, { cache: 'force-cache' })
       if (!y.ok) throw Error(ad + ' ' + y.status)
       const oku = y.body.getReader(), dizi = []
@@ -53,15 +53,19 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
         const { done, value } = await oku.read()
         if (done) return new Blob(dizi)
         dizi.push(value); cubuk.value = inen += value.length
-        durum.textContent = 'Yükleniyor %' + Math.min(99, Math.floor(inen / 6675742 * 100))
+        durum.textContent = 'Yükleniyor %' + Math.min(99, Math.floor(inen / 6675837 * 100))
       }
     }))
     const sayfa = await new Response(new Blob(parcalar).stream().pipeThrough(new DecompressionStream('gzip'))).text()
     durum.textContent = 'Açılıyor'
-    await new Promise(r => setTimeout(r, 50))
+    // Oyun bu sayfanın yerine geçer. Önce ziyaret sayacının göndermesi beklenir, sayaç engelliyse oyun yine açılır.
+    const bekle = ms => new Promise(r => setTimeout(r, ms))
+    const yuklendi = document.readyState === 'complete' ? Promise.resolve() : new Promise(r => addEventListener('load', r, { once: true }))
+    await Promise.race([yuklendi.then(() => bekle(150)), bekle(1500)])
     document.open(); document.write(sayfa); document.close()
   } catch (hata) { console.error(hata); dur('Oyun yüklenemedi. Bağlantını kontrol et.') }
 })()
 </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f56eb419f9554a63bcad6e27d076808a"}'></script>
 </body>
 </html>
