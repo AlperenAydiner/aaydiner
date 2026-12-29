@@ -22,7 +22,9 @@
 <style>
 @font-face{font-family:K;src:url(barlow-condensed-latin-900-italic.woff2)}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-content:center;justify-items:center;gap:14px;padding:20px;background:#3f2592;color:#fff;font:16px/1.5 system-ui,sans-serif;text-align:center}
+body{margin:0;background:#3f2592;color:#fff;font:16px/1.5 system-ui,sans-serif}
+.ac{min-height:86vh;min-height:86dvh;display:grid;place-content:center;justify-items:center;gap:14px;padding:20px;text-align:center}
+article{max-width:680px;margin:auto;padding:0 20px 48px}article h2{font-size:22px;margin:28px 0 8px}article p{margin:0 0 12px}article a{margin:0}
 h1{font:italic 900 clamp(52px,12vmin,96px)/.9 K,sans-serif;margin:0}
 progress{width:min(320px,76vw);height:10px;appearance:none;border:0;border-radius:5px;overflow:hidden;background:#ffffff38}
 progress::-webkit-progress-bar{background:#ffffff38}progress::-webkit-progress-value{background:#fff}progress::-moz-progress-bar{background:#fff}
@@ -31,12 +33,24 @@ button{font:700 17px system-ui,sans-serif;color:#3f2592;background:#fff;border:0
 </style>
 </head>
 <body>
+<div class="ac">
 <h1>Kurye 06</h1>
 <progress id="cubuk" max="6675837" value="0" aria-label="Oyun yükleniyor"></progress>
 <p id="durum" role="status">Yükleniyor</p>
 <button id="tekrar" hidden>Tekrar dene</button>
 <noscript>Oyun için tarayıcında JavaScript açık olmalı.</noscript>
 <nav><a href="/">Oyun hakkında</a><a href="destek.html">Destek</a><a href="/gizlilik.html">Gizlilik</a></nav>
+</div>
+<article>
+<h2>Oyun yüklenirken</h2>
+<p>Kurye 06, Ankara'nın Bahçelievler semtinde geçen bir motor kuryesi oyunu. 50'lik bir scooterla başlıyorsun. Siparişi restorandan alıp çantaya koyuyor, süre bitmeden müşterinin kapısına çıkarıyorsun.</p>
+<p>Oyun yaklaşık 7 MB indirir ve hazır olunca kendiliğinden açılır. Üyelik gerekmez. Kariyerin bu tarayıcıda saklanır.</p>
+<h2>Tuşlar</h2>
+<p>Bilgisayarda W A S D veya ok tuşlarıyla sürer ve yürürsün. F motora bindirir ve indirir, E yakındaki işi yapar, M haritayı açar, C kamerayı değiştirir. Telefonu yan tut, düğmeler ekranda çıkar.</p>
+<h2>İlk teslimat</h2>
+<p>Teklifte ücret, yol ve süre yazar. Kabul edince haritadaki mavi çizgiyi izle. Restoranda motordan in, paketi tezgâhtan al ve motorun çantasına koy. Adreste apartmana gir, asansörle doğru kata çık. Çarpışma pakete zarar verir, bu yüzden kavşaklara yavaş gir.</p>
+<p>Daha fazlası için <a href="/rehber.html">oyun rehberine</a>, <a href="/yazilar/kariyer-rehberi.html">kariyer rehberine</a> ve <a href="/motorlar.html">motor listesine</a> bakabilirsin.</p>
+</article>
 <script>
 (async () => {
   const cubuk = document.getElementById('cubuk'), durum = document.getElementById('durum'), tekrar = document.getElementById('tekrar')
